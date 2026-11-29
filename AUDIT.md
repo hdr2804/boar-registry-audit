@@ -416,6 +416,22 @@ exactly its observed effect size, +0.017 = the MDE the reopen rule demands.)*
   only inside F-2238's `n` field and the DEVICE-FINAL report — the public text alone
   shows an unexplained 4-item discrepancy at the record's most important number.
 
+- **The 0.50 bar lives on two different scales in the record's own files.**
+  `scorers/score.py` sets `BOUNTY_BAR = 0.50` and compares it against
+  `floor_adjusted_u`, and its `floor_ratio` docstring states "the bar is defined
+  on this, not on the raw ratio"; `harness/ladder.py` (line 192) calls the same
+  number "The 0.50 raw bar the project uses". The two are not interchangeable:
+  floor-adjusted U is Σ(m−1)/Σ(m_ref−1), a third scale again from ladder.py's
+  own above-decline rescale (raw − 0.306)/0.694. Recomputed from the published
+  DEVICE-FINAL judgment files, the headline floor-adjusted U 0.165 (Opus) is a
+  raw ratio of 0.341 — about 68% of a raw 0.50 bar, not the 33% a same-scale
+  reading suggests; the bar as executed (0.50 floor-adjusted) corresponds to raw
+  ≈ 0.60, which is indeed below Haiku-from-memory's raw 0.653, so ladder.py's
+  sentence is true only under the floor-adjusted reading its own label
+  contradicts. A raw 0.50 bar would sit at floor-adjusted ≈ 0.371. (Claim 10027
+  raises the same scale question but converts with the above-decline rescale;
+  its 0.4205 raw / 84.1% figures do not reproduce.)
+
 ---
 
 ## 5. Reproduction
