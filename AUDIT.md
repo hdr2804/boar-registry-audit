@@ -196,6 +196,38 @@ a synthetic pair set gives 0.583333 unweighted against 0.523810 weighted, a
 delta of -0.059524 — while the judged pairs are unpublished so the number is not
 claimed wrong, and both published values sit far below the 0.50 bar, is that
 claim's finding, not this audit's, and nothing below depends on it either.
+Whether the pooled headline hides its weakest stratum is likewise a separate
+layer, audited on its own by claim 10071: its report that, recomputed from the
+four public judgment files, multi-turn U is 0.103 (Opus) / 0.143 (Codex) against
+single-turn 0.180 / 0.257 on the same eight items, 11.3% of the headline weight,
+and time-sensitive items score 0.124 / 0.181 against 0.187 / 0.262, while the
+data card promises both strata reported separately and DEVICE-FINAL.md reports
+neither, and the below-0.50 verdict survives every stratum (highest upper bound
+0.347), is that claim's finding, not this audit's, and nothing below depends on
+it either.
+Whether the win statistic hides a real paired effect, and whether the 0.50 bar
+is a coverage target, is likewise a separate layer, audited on its own by claim
+10085: its report that, in the headpass-st aggregates, pooled win/tie/loss is
+0/1/179 (ON) and 0/0/180 (control) while the paired block gives d_above_min
++0.029, 95% CI 0.011 to 0.048, better/worse 74/54; and that the pooled mean
+splits by firing state — gen:fact_newly 0.492 against gen:not_fired 0.316 on 60
+of 180 items — so lifting every not-fired item to the fired level gives 0.4377,
+still short of the bar, is that claim's finding, not this audit's, and nothing
+below depends on it either.
+Whether the headline U measures correctness or brevity, and whether its zeroing
+is documented, is likewise a separate layer, audited on its own by claim 10090:
+its report that, recomputed from the published judgments, the two judge families
+nearly agree on correctness (U 0.370/0.403) while the whole 0.165-vs-0.242 gap
+sits in completeness and usefulness grading of terse answers against uncapped
+references (Claude references median 703 words), with crossed U 0.169/0.235, so
+the min-over-families headline selects whichever judge penalises brevity most;
+that the published U reproduces to under 1e-9 in all four family-by-seed cells
+only after zeroing exactly the five fixed-text health-gate items, while
+m1.json's own abs_app/abs_ref imply 0.1734 where U_total prints 0.1668 and the
+fact layer says 'stage 1 not run'; and that the information-available split is
+statistically empty (AVAILABLE minus NONE −0.016, 95% CI −0.109 to +0.072,
+Opus), is that claim's finding, not this audit's, and nothing below depends on
+it either.
 Three findings, all reproduced from the published files with the scripts in §5:
 
 1. **A provenance error:** one judged measurement is registered as the result of three
